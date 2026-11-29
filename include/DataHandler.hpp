@@ -45,7 +45,7 @@ public:
     double lidar_end_time = 0, first_lidar_time = 0.0;
     int feats_down_size = 0, NUM_MAX_ITERATIONS = 0;
 
-    bool lidar_pushed, flg_first_scan = true, flg_EKF_inited, als2mls_saved = false;
+    bool lidar_pushed = false, flg_first_scan = true, flg_EKF_inited = false, als2mls_saved = false;
     bool scan_pub_en = false, dense_pub_en = false, map_init = false;
 
     double timediff_lidar_wrt_imu = 0.0;
